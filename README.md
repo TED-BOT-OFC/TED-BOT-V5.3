@@ -2,7 +2,7 @@
 
 <h1 align="center">
 <p>
-<img src= "https://xatimg.com/image/Cnax4EXEVRg5.jpg" alt="𝐓𝐄𝐃 𝐁𝐎𝐓 𝐕5.3" width="1080">
+<img src= "https://xatimg.com/image/cljGtx6UOEpT.jpg" alt="𝐓𝐄𝐃 𝐁𝐎𝐓 𝐕5.3" width="1080">
 </p>
 
 <p align="center">
