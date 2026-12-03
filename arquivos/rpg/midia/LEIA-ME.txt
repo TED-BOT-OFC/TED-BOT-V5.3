@@ -1,0 +1,11 @@
+IMAGEM DO MENU RPG (embutida)
+
+O menu RPG usa a MESMA imagem do menu principal (settings/todasimg.json).
+Na primeira vez que alguém usar .menurpg, o bot baixa essa imagem e salva aqui:
+
+  menu.jpg
+
+Depois disso o menu usa sempre este arquivo, sem depender da internet.
+
+Para trocar a imagem: coloque outra com o nome menu.jpg (ou menu.png) nesta pasta,
+ou apague o menu.jpg para o bot baixar de novo do todasimg.json.
